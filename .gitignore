@@ -1,5 +1,12 @@
+# Python cache ve derlenmiş dosyalar
 __pycache__/
 *.pyc
+
+# Backup klasörleri
 backups/
+
+# MySQL veri klasörleri
 mysql-data-*/
+
+# Virtual environment
 venv/
